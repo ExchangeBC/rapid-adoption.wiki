@@ -58,7 +58,7 @@ Other important considerations in the Terms you need to know include that there 
  
 
 ###Finding Pay for Pull opportunities on the BCDevExchange
-We are setting up a page on [BCDevExchange.org](https://bcdevexchange.org/home) to list the Pay for Pull issues in a central place. They will also appear on various profile pages on the BCDevExchange website.
+We are setting up a page on [BCDevExchange.org](https://bcdevexchange.org/developers) to list the Pay for Pull issues in a central place. They will also appear on various profile pages on the BCDevExchange website.
 
 ###Asking questions about a Pay for Pull
 To make sure everyone has access to all the information being exchanged, we’re using GitHub to facilitate all Q&As related to an issue. Post all questions you have on a Pay for Pull in the issue by using the comment function in GitHub. The government technical contact will respond there.
