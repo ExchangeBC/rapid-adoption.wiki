@@ -3,6 +3,11 @@
 ###What is Pay for Pull?
 Essentially it’s cash for code. Here are the steps:
 
+###Pay for Pull is an experiment
+It's an exploration in new ways to do IT development.This is a big departure from how we typically manage our development work; usually we describe development work at a project level in very general terms to get a contract in place. This is a much more granular approach.
+
+This is a brand new process and we are taking a “learn by doing” approach. You can expect that we have a strong desire to collaborate and that we value your time. We expect that you understand that we may hit bumps in the road and that we are committed to making this process a success.
+
 1. We label a GitHub issue with a “Help Wanted” and a “$ Amount."
 2. In the issue, we include a user story and acceptance criteria that describes what we want.
 3. You read the issue and ask us questions in the issue comments if needed.
@@ -12,14 +17,9 @@ Essentially it’s cash for code. Here are the steps:
 5. You include a copy of the Terms with your completed information. 
 7. If we merge your contribution, we’ll pay you via PayPal.
 
-In a nutshell, we are talking about using a single GitHub issue to pay for work done in single pull request. To avoid complications like custom applications, reverse auctions or registrations, we use GitHub, PayPal and flat rate payments.
-
-###Pay for Pull is an experiment
-It's an exploration in new ways to do IT development.This is a big departure from how we typically manage our development work; usually we describe development work at a project level in very general terms to get a contract in place. This is a much more granular approach.
-
-This is a brand new process and we are taking a “learn by doing” approach. You can expect that we have a strong desire to collaborate and that we value your time. We expect that you understand that we may hit bumps in the road and that we are committed to making this process a success.
-
 We will evaluate each pull request and choose the best solution to the issue based on the success criteria and the opinion of the repo's technical contact. This is a somewhat subjective process and we want it to be engaging rather than competitive so we encourage comments and questions in order to work collaboratively towards the best solution.
+
+In a nutshell, we are talking about using a single GitHub issue to pay for work done in single pull request. To avoid complications like custom applications, reverse auctions or registrations, we use GitHub, PayPal and flat rate payments.
 
 ###How does payment work?
 The technical contact will notify you via the GitHub comments section on the Pull Request if it will be merged (accepted) or closed (rejected).
