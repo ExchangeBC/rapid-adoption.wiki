@@ -47,7 +47,7 @@ Once you have your PayPal Business account, you will need to create a “Pay Now
 ### Who can participate in a Pay for Pull?
 Pay for Pull opportunities are open to all developers. So, unless you have a conflict of interest which could occur if you were involved in developing the opportunity or have a personal relationship with the technical contact in all likelihood you’re good to go.
 
-###What are the Terms of the Pay for Pull transactions?
+###What are the [Terms](https://github.com/BCDevExchange/rapid-adoption/wiki/Pay-For-Pull-Terms) of the Pay for Pull transactions?
 The Terms set the rules for participation in a Pay for Pull, including how you’ll get paid if you are successful. You need to read, accept, and include the Terms with your with your pull request.
 
 The Terms require the government organization issuing the opportunity to review pull requests in the order received and to make payment decisions based on the acceptance criteria in the issue. 
