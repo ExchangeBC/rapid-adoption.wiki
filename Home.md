@@ -17,7 +17,7 @@ Essentially it’s cash for code. Here are the steps:
 5. You include a copy of the Terms with your completed information. 
 7. If we merge your contribution, we’ll pay you via PayPal.
 
-We will evaluate each pull request and choose the best solution to the issue based on the success criteria. This is a somewhat subjective process and we want it to be engaging rather than competitive so we encourage comments and questions in order to work collaboratively towards the best solution.
+We will evaluate each pull request and choose the best solution to the issue based on the acceptance criteria. This is a somewhat subjective process and we want it to be engaging rather than competitive so we encourage comments and questions in order to work collaboratively towards the best solution.
 
 In a nutshell, we are talking about using a single GitHub issue to pay for work done in single pull request. To avoid complications like custom applications, reverse auctions or registrations, we use GitHub, PayPal and flat rate payments.
 
