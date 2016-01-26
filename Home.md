@@ -66,5 +66,10 @@ To make sure everyone has access to all the information being exchanged, we’re
 
 If you have a question about Pay for Pull in general, open an issue in this repository – we’d be happy to answer.
 
+###Notify us you are working on a Pay for Pull
+We want to build a community of developers contributing to government projects. To keep people engaged we want participation in Pay for Pull opportunities to be a positive experience. 
+ 
+If you intend to work on an issue, please notify everyone by making a comment in the comment section of the issue. The intention is to help others see who else intend to work on the issue. 
+
 ###Does a Pay for Pull have a submission period?
 Some Pay for Pull opportunities will remain open for a certain period of time, while others will remain open until the issue is resolved. If there is a time limit for considering pull requests, it will be identified in the issue description.
