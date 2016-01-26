@@ -12,7 +12,7 @@ Essentially it’s cash for code. Here are the steps:
 2. In the issue, we include a user story and acceptance criteria that describes what we want.
 3. You read the issue and ask us questions in the issue comments if needed.
 4. You read the Terms included in the repository.
-5  You add a comment in the comments section of the issue letting everyone know that you intend to work on the issue.
+5. You add a comment in the comments section of the issue letting everyone know that you intend to work on the issue.
 6. You fork the code and do the work.
 7. You open a pull request with your finished code and add a PayPal payment link in the comments section so we can pay you.
 8. You include a copy of the Terms with your completed information. 
