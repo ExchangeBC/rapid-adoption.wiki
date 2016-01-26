@@ -12,6 +12,8 @@ In a numbered list, give specifics about what the solution should do.
 
 We will evaluate each pull request and choose the best solution to the issue based on the acceptance criteria. Submit the best solution and you could be paid $1000.
 
+Optional: More than one pull request may be considered for payment on this issue.
+
 Please read the Contribution Guidelines [link to repo contributing file] for the Terms that set the rules for participation in a Pay for Pull, including how you’ll get paid if you are successful.
 
 Have questions? Please post your questions in the comments section below this issue.
