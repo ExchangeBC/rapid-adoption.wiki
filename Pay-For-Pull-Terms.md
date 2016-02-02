@@ -84,12 +84,17 @@ d)withdraw a Pull Request at any time before the Issuer makes a Payment.
 
 11.Developers are responsible for:
 
-a)ensuring their Pull Requests are complete and are in compliance with the Pay for Pull Opportunity and these Terms;
-b)their own expenses in participating in a Pay for Pull Opportunity, including any costs in preparing a Pull Request;
-c)accepting and complying with the terms of use of sites used in conjunction with a Pay for Pull Opportunity (e.g. GitHub, PayPal);
-d)ensuring they have the ability and authority to submit a Pull Request and accept these Terms applicable to the Pay for Pull Opportunity;
-e)determining, managing and paying any income or other taxes, fees or applicable payments that may be incurred as a result of a Payment; and
-f)complying with all applicable laws in relation to the submission of a Pull Request and receipt of a Payment.
+a) ensuring their Pull Requests are complete and are in compliance with the Pay for Pull Opportunity and these Terms;
+
+b) their own expenses in participating in a Pay for Pull Opportunity, including any costs in preparing a Pull Request;
+
+c) accepting and complying with the terms of use of sites used in conjunction with a Pay for Pull Opportunity (e.g. GitHub, PayPal);
+
+d) ensuring they have the ability and authority to submit a Pull Request and accept these Terms applicable to the Pay for Pull Opportunity;
+
+e) determining, managing and paying any income or other taxes, fees or applicable payments that may be incurred as a result of a Payment; and
+
+f) complying with all applicable laws in relation to the submission of a Pull Request and receipt of a Payment.
 
 **Representations and Warranties**
 
